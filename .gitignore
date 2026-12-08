@@ -20,3 +20,9 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Local-only test credentials
+TEST_CREDENTIALS.md
+D25DCE164_SetB_Screenshot_Guide.docx
+MEDISLOT_API_TESTING_GUIDE.md
+MEDISLOT_COMPLETE_WORKFLOW.md
